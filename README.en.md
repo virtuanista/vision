@@ -1,10 +1,7 @@
 <p align="center"><a href="README.md">Español</a> · <b>English</b></p>
 
 <a href="https://virtuanista.github.io/vision/?lang=en">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/hero-oscuro.webp">
-    <img src="docs/hero-claro.webp" width="100%" alt="VISION: an emoji deck made only of points">
-  </picture>
+  <img src="docs/hero.webp" width="100%" alt="VISION: an emoji deck made only of points">
 </a>
 
 <h1 align="center">VISION</h1>
@@ -63,4 +60,4 @@ This repository does not include a license file. The paid version has its own te
 
 ---
 
-<p align="center">Made by <a href="https://github.com/virtuanista">Pepe Alvar</a></p>
+<p align="center">Made by <a href="https://github.com/virtuanista">Pepe Alvar</a> · <a href="https://virtuanista.github.io/en/">Portfolio</a> · <a href="https://virtuanista.github.io/en/p/vision/">Project page</a></p>

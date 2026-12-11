@@ -1,10 +1,7 @@
 <p align="center"><b>Español</b> · <a href="README.en.md">English</a></p>
 
 <a href="https://virtuanista.github.io/vision/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/hero-oscuro.webp">
-    <img src="docs/hero-claro.webp" width="100%" alt="VISION: un tablero de emojis hecho solo de puntos">
-  </picture>
+  <img src="docs/hero.webp" width="100%" alt="VISION: un tablero de emojis hecho solo de puntos">
 </a>
 
 <h1 align="center">VISION</h1>
@@ -63,4 +60,4 @@ Este repositorio no incluye un archivo de licencia. La versión de pago tiene su
 
 ---
 
-<p align="center">Hecho por <a href="https://github.com/virtuanista">Pepe Alvar</a></p>
+<p align="center">Hecho por <a href="https://github.com/virtuanista">Pepe Alvar</a> · <a href="https://virtuanista.github.io/">Portafolio</a> · <a href="https://virtuanista.github.io/p/vision/">Ficha del proyecto</a></p>
